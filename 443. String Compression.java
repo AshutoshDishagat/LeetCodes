@@ -17,7 +17,7 @@ class Solution {
                     chars[idx++] = digit;
                 }
             }
-            i--;
+            i--
         }
         return idx;
     }
